@@ -1,0 +1,421 @@
+﻿.NewHeader {
+    color: #a0a0ff;
+    text-shadow: 2px 2px 5px rgba(202, 202, 255, 0.4);
+    background: -webkit-linear-gradient(#c5c5c5, #5d5d5d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 25px;
+    padding: 15px;
+    float: left
+}
+/*------------------------------------------------------------------*/
+.homwbody {
+    background: url('../images/great color 5.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.adminbody {
+    background: url('../images/superdupercoolskeleton.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.delete {
+    background: url('../images/lighting guy.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.whatisbully {
+    background: url('../images/great color 4 .png');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.tohen {
+    background: url('../images/great color 3.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.enjoylife {
+    background: url('../images/great color.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.login_body {
+    background: url('../images/verymeme.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*-------------------------------------------------*/
+.avatar{
+    width:100px; 
+    border-radius:50%;
+    height:50px;
+    position:absolute;
+    top: -100px;
+    left: 30%; 
+}
+.loginbox {
+    width: 320px;
+    height: 500px;
+    background: #000;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    padding: 70px 30px;
+}
+.loginbox input[type="text"]{
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+    background:none;
+}
+.Password-login {
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+    background: none;
+}
+.Submit-button {
+    border: none;
+    outline: none;
+    height: 40px;
+    width: 80%;
+    background: #fb2525;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 20px;
+}
+.deletebutton {
+    border: none;
+    outline: none;
+    height: 40px;
+    width: 80%;
+    background: #fb2525;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 20px;
+}
+.deletbox input[type="submit"]:hover {
+    cursor: pointer;
+    background: #ffc107;
+    color: #000;
+}
+
+.deletbox a{
+    color:azure;
+}
+.deletbox a:hover{
+    color:#0ef7e3;
+}
+.loginbox input[type="submit"]:hover {
+    cursor: pointer;
+    background: #ffc107;
+    color: #000;
+}
+.loginbox a {
+   text-decoration: none;
+   font-size: 12px;
+   line-height: 20px;
+   color: darkgray;
+}
+.loginbox a:hover {
+        color: #ffc107;
+}
+/*-----------------*/
+.Registerbox {
+    width: 320px;
+    height: 700px;
+    background: #000;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    padding: 70px 30px;
+}
+
+.Registerbox input[type="text"] {
+        border: none;
+        border-bottom: 1px solid #fff;
+        outline: none;
+        height: 40px;
+        color: #fff;
+        font-size: 16px;
+        background: none;
+}
+
+.Password-login {
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+    background: none;
+}
+
+.Submit-button {
+    border: none;
+    outline: none;
+    height: 40px;
+    width: 80%;
+    background: #fb2525;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 20px;
+}
+
+.Registerbox input[type="submit"]:hover {
+    cursor: pointer;
+    background: #ffc107;
+    color: #000;
+}
+.discord_link {
+    height: 200%;
+    width:200%;
+    background: #020b20;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 10px;
+    text-align:center;
+    left:50%
+}
+.discord_link_holder{
+    position:absolute;
+    top:50%;
+    left:35%;
+
+}
+.first_advice_border a:is(:hover) {
+    cursor: pointer;
+    background:#121ea7;
+    color: #000;
+}
+
+.Registerbox a {
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 20px;
+    color: darkgray;
+}
+  .Registerbox a:hover {
+        color: #ffc107;
+}
+.error-massage {
+        color: red;
+        font-size: 10px;
+     
+     
+}
+    /*--------------------*/
+body {
+    margin: 250px;
+    background-color: powderblue;
+    background-blend-mode: soft-light;
+}
+ h2{
+     font-size:24px;
+ }
+ p{
+    font-size: 18px;
+ }
+.PageTitle {
+    text-shadow: 2px 2px 5px rgba(202, 202, 255, 0.4);
+    font-size: 30px;
+    margin: 0;
+    padding: 0 0 20px;
+    text-align: center; 
+    top: 150%;
+}
+.first_advice_border {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f2f2f2;
+    height: 10%;
+    border-radius:10px
+}
+.first_advice_border h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+    .first_advice_border p {
+        margin:20px;
+        font-size: 16px;
+        margin-bottom: 10px;
+        position: relative;
+        height: 200px;
+    }
+.first-title {
+    font-size: 50px;
+    font-weight: bolder;
+    color: black;
+    text-shadow: 1px 1px 1px;
+}
+.secondery-title {
+    font-family: 'Montserrat',sans-serif;
+    
+}
+.first-advise {
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    top: 50%;
+    text-decoration: underline 2px;
+}
+.second-advise {
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    position:absolute;
+}
+/*-------------------------*/
+.bro_shocked {
+    width: 100%;
+    height: 100%;
+}
+.grass-img {
+    width: 100%;
+    height: 100%;
+}
+.braking_up {
+    width: 100%;
+    height: 100%;
+}
+.surviver {
+    width: 100%;
+    height: 100%;
+}
+.biden_blast {
+    width: 100%;
+    height: 100%;
+}
+.treatyourself {
+    width: 100%;
+    height: 100%;
+}
+.gingersillycat {
+    width: 100%;
+    height: 100%;
+}
+.hellokitty {
+    width: 100%;
+    height: 100%;
+}
+.unity {
+    width: 100%;
+    height: 100%;
+}
+.nature {
+    width: 100%;
+    height: 100%;
+}
+.airbaloon {
+    width: 100%;
+    height: 100%;
+}
+.dream {
+    width: 100%;
+    height: 100%;
+}
+/*-------------*/
+.advise-three {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    background-size: 10px;
+}
+.advise-four {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+.advise-five {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+
+table, th, td {
+    border: 1px solid;
+    background: url('../images/white shadow.jpg');
+    /* Full height */
+    height: 100%;
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+}
+
+
+.background-image {
+    margin: 0;
+    padding: 0;
+    background: url('../images/supe№dupercoolskeleton.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: sans-serif;
+}
+.what_here {
+    border: 2px solid black;
+    padding: 25px;
+    background-repeat: no-repeat;
+    background-size: 300px 100px;
+    background-color: whitesmoke;
+}
+.final-advise {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    font-size: 30px;
+}
+
+

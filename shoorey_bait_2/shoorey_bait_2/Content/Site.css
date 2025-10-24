@@ -1,0 +1,96 @@
+﻿.NewHeader {
+    color: #a0a0ff;
+    text-shadow: 2px 2px 5px rgba(202, 202, 255, 0.4);
+    background: -webkit-linear-gradient(#c5c5c5, #5d5d5d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 25px;
+    padding: 15px;
+    float: left
+}
+.error-massage {
+    background-color: black;
+    color: red;
+    font-weight: bolder;
+    font-size: 30px;
+}
+body {
+    background-color: lightblue;
+    background-blend-mode: soft-light;
+}
+ h2{
+     font-size:24px;
+ }
+ p{
+    font-size: 18px;
+ }
+.PageTitle {
+    text-shadow: 2px 2px 5px rgba(202, 202, 255, 0.4);
+    font-size: 30px;
+}
+.first-title {
+    font-size: 50px;
+    font-weight: bolder;
+    color: black;
+    text-shadow: 1px 1px 1px
+}
+.secondery-title {
+    font-family: 'Montserrat',sans-serif;
+    
+}
+.first-advise {
+    color: lawngreen;
+    background-color:dimgray;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+.second-advise {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+.grass-img{
+    
+}
+.advise-three {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    background-size: 10px;
+}
+.advise-four {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+.advise-five {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+}
+
+
+
+
+
+
+.final-advise {
+    background-color: lawngreen;
+    font-weight: bold;
+    border-radius: 10px;
+    font-style: italic;
+    text-shadow: 0.5px 0.5px 0.5px;
+    font-size:30px;
+}
+
+
